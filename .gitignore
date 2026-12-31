@@ -1,0 +1,28 @@
+# 敏感配置与密钥（由 OneDrive 硬链接同步，严禁入 Git）
+party.conf
+.config*.yaml
+.env
+*.pem
+*.key
+
+# 状态与归档文档（由 OneDrive 硬链接同步，严禁入 Git）
+PROJECT_STATE.md
+CHANGELOG.md
+ARCHIVE.md
+
+# 本地运行数据、索引与日志
+hist/
+logs/
+*.log
+*.db
+*.db-shm
+*.db-wal
+
+# 大型第三方二进制（本地保留运行，不入 Git）
+copyparty-sfx.py
+Macast/*.exe
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.pyc
+.venv/
